@@ -11,7 +11,7 @@ import logoTersuara from "../assets/logofix.png";
 import pertaminaLogo from "../assets/pertamina-logo.png";
 import { useAuth } from "../context/AuthContext";
 
-const WA_NUMBER = "+62 822-6105-7620";
+const WA_NUMBER = "6282261057620";
 
 const NAV_LINKS = [
   {
@@ -53,8 +53,8 @@ export default function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 bg-cream/95 backdrop-blur-md">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
-        <div className="bg-white border border-line rounded-2xl shadow-soft overflow-hidden">
+      <div className="max-w-7xl 2xl:max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 py-3">
+        <div className="bg-white border border-line rounded-2xl shadow-soft">
 
           {/* =====================================================
               HEADER / BRAND
@@ -79,10 +79,10 @@ export default function Navbar() {
             >
               {/* LOGO */}
               {/* LOGO TERSUARA */}
-<img
-  src={logoTersuara}
-  alt="Logo TERSUARA"
-  className="
+              <img
+                src={logoTersuara}
+                alt="Logo TERSUARA"
+                className="
     w-20
     h-12
     sm:w-24
@@ -90,7 +90,7 @@ export default function Navbar() {
     object-contain
     shrink-0
   "
-/>
+              />
 
               {/* NAMA BRAND */}
               <div className="leading-none">
@@ -169,10 +169,9 @@ export default function Navbar() {
                     font-semibold
                     whitespace-nowrap
                     transition-colors
-                    ${
-                      isActive
-                        ? "text-primary"
-                        : "text-ink hover:text-primary"
+                    ${isActive
+                      ? "text-primary"
+                      : "text-ink hover:text-primary"
                     }
                     `
                   }
@@ -192,10 +191,9 @@ export default function Navbar() {
                           bg-primary
                           transition-transform
                           origin-center
-                          ${
-                            isActive
-                              ? "scale-x-100"
-                              : "scale-x-0"
+                          ${isActive
+                            ? "scale-x-100"
+                            : "scale-x-0"
                           }
                         `}
                       />
@@ -357,10 +355,9 @@ export default function Navbar() {
                       leading-none
                       font-semibold
                       transition-colors
-                      ${
-                        isActive
-                          ? "bg-primary-tint text-primary"
-                          : "text-ink hover:bg-cream"
+                      ${isActive
+                        ? "bg-primary-tint text-primary"
+                        : "text-ink hover:bg-cream"
                       }
                       `
                     }

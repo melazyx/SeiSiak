@@ -9,8 +9,8 @@ import pertaminaLogo from "../assets/pertamina-logo.png";
 import tersuaraLogo from "../assets/logofix.png";
 
 const ADDRESS = "Jl. Sumber Sari, Tj. Rhu, Lima Puluh, Kota Pekanbaru, Riau 28151";
-const PHONE = "+62 822-6105 7620";
-const WA_NUMBER = "+62 822-6105-7620";
+const PHONE = "6282261057620";
+const WA_NUMBER = "6282261057620";
 
 const menu = [
   { to: "/", label: "Beranda" },

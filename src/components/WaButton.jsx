@@ -1,6 +1,6 @@
 import { MessageCircle } from "lucide-react";
 
-const WA_NUMBER = "+62 822-6105-7620"; // sesuaikan kalau nomornya beda
+const WA_NUMBER = "6282261057620"; // sesuaikan kalau nomornya beda
 
 export default function WaButton({ message, full = false, label = "Tanya via WhatsApp" }) {
   const href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(message)}`;

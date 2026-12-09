@@ -6,7 +6,7 @@ import {
 
 import { getProductImage } from "../utils/productImages";
 
-const WA_NUMBER = "+62 822-6105-7620";
+const WA_NUMBER = "6282261057620";
 
 function getCategoryLabel(item) {
   if (item?.tipe) {

@@ -20,7 +20,7 @@ import { useTernak } from "../context/TernakContext";
 
 import kambingImage from "../assets/kambing-perah.jpeg";
 
-const WA_ADMIN = "+62 822-6105-7620";
+const WA_ADMIN = "6282261057620";
 
 /* =========================================================
    HELPER

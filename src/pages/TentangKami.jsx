@@ -26,7 +26,7 @@ import { useGaleri } from "../context/GaleriContext";
 import pertaminaLogo from "../assets/pertamina-logo.png";
 import fuelTerminalImage from "../assets/fuel-terminal.jpeg";
 
-const NOMOR_WHATSAPP = "+62 822-6105-7620";
+const NOMOR_WHATSAPP = "6282261057620";
 
 export default function TentangKami() {
   const { kegiatan, loading } = useKegiatan();
@@ -48,7 +48,7 @@ export default function TentangKami() {
 
   function handleMaps() {
     const url =
-      "https://maps.app.goo.gl/zW5NRaU5kS7W7mzt7";
+      "https://maps.app.goo.gl/MZB46U7hDJMgZg1Z8?g_st=iw";
 
     window.open(url, "_blank");
   }
