@@ -3,15 +3,14 @@ import {
   Phone,
   MapPin,
   Mail,
-  PawPrint,
 } from "lucide-react";
 
 import pertaminaLogo from "../assets/pertamina-logo.png";
+import tersuaraLogo from "../assets/logofix.png";
 
-const ADDRESS = "Jl. Sei Siak, Pekanbaru, Riau";
-const PHONE = "0812 7095 8582";
-const EMAIL = "juragankambing@seisiak.id";
-const WA_NUMBER = "6281270958582";
+const ADDRESS = "Jl. Sumber Sari, Tj. Rhu, Lima Puluh, Kota Pekanbaru, Riau 28151";
+const PHONE = "+62 822-6105 7620";
+const WA_NUMBER = "+62 822-6105-7620";
 
 const menu = [
   { to: "/", label: "Beranda" },
@@ -25,7 +24,7 @@ export default function Footer() {
   const whatsappLink =
     `https://wa.me/${WA_NUMBER}?text=` +
     encodeURIComponent(
-      "Halo, saya ingin bertanya tentang Juragan Kambing Sei Siak."
+      "Halo, saya ingin bertanya tentang TERSUARA."
     );
 
   return (
@@ -35,24 +34,31 @@ export default function Footer() {
 
           {/* BRAND */}
           <div>
-            <Link to="/" className="inline-flex items-center gap-3">
-              <div className="w-11 h-11 rounded-full bg-secondary flex items-center justify-center shrink-0">
-                <PawPrint size={19} className="text-white" />
+            <Link
+              to="/"
+              className="inline-flex items-center gap-3 group"
+            >
+              <div className="w-11 h-11 flex items-center justify-center shrink-0">
+                <img
+                  src={tersuaraLogo}
+                  alt="Logo TERSUARA"
+                  className="w-full h-full object-contain"
+                />
               </div>
 
               <div className="leading-tight">
                 <p className="font-heading text-sm font-extrabold text-ink">
-                  JURAGAN KAMBING
+                  TERSUARA
                 </p>
 
                 <p className="text-xs font-bold text-primary">
-                  SEI SIAK
+                  TERNAK SUMBER SARI SEJAHTERA
                 </p>
               </div>
             </Link>
 
             <p className="mt-4 text-[10px] sm:text-xs text-muted leading-relaxed max-w-[240px]">
-              Peternakan lokal Sei Siak dengan produk berkualitas
+              Peternakan lokal TERSUARA dengan produk berkualitas
               dan layanan titip ternak yang dikelola secara
               bertanggung jawab.
             </p>
@@ -62,7 +68,7 @@ export default function Footer() {
               <div className="w-2 h-2 rounded-full bg-primary" />
 
               <span className="text-[10px] font-semibold text-primary">
-                Peternakan Lokal Sei Siak
+                Peternakan Lokal TERSUARA
               </span>
             </div>
           </div>
@@ -122,20 +128,6 @@ export default function Footer() {
                 </span>
               </a>
 
-              {/* EMAIL */}
-              <a
-                href={`mailto:${EMAIL}`}
-                className="flex items-start gap-2.5 group"
-              >
-                <div className="w-6 h-6 rounded-full bg-primary-tint flex items-center justify-center shrink-0">
-                  <Mail size={12} className="text-primary" />
-                </div>
-
-                <span className="text-[10px] sm:text-xs text-muted group-hover:text-primary transition-colors break-all leading-relaxed">
-                  {EMAIL}
-                </span>
-              </a>
-
             </div>
           </div>
 
@@ -171,21 +163,21 @@ export default function Footer() {
 
             <p className="mt-3 text-[9px] sm:text-[10px] text-muted leading-relaxed max-w-[230px]">
               Mendukung pengembangan UMKM dan peternakan
-              berkelanjutan di wilayah Sei Siak.
+              berkelanjutan.
             </p>
           </div>
 
         </div>
-      </div>
+      </div >
 
       {/* COPYRIGHT */}
-      <div className="border-t border-line">
+      <div div className="border-t border-line" >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 
           <div className="flex flex-col sm:flex-row items-center justify-between gap-2">
 
             <p className="text-[9px] sm:text-[10px] text-muted text-center sm:text-left">
-              © {new Date().getFullYear()} Juragan Kambing Sei Siak.
+              © {new Date().getFullYear()} TERSUARA.
               Semua hak dilindungi.
             </p>
 
@@ -197,6 +189,6 @@ export default function Footer() {
 
         </div>
       </div>
-    </footer>
+    </footer >
   );
 }

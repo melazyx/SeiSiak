@@ -22,7 +22,7 @@ import heroImage from "../assets/hero-kambing.jpeg";
 import { useProduk } from "../context/ProdukContext";
 import { useKegiatan } from "../context/KegiatanContext";
 
-const WA_NUMBER = "6281270958582";
+const WA_NUMBER = "+62 822-6105-7620";
 
 const FILTERS = [
   "Semua",

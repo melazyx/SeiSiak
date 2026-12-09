@@ -25,7 +25,7 @@ import kambingImage from "../assets/kambing-perah.jpeg";
 import ayamImage from "../assets/hero-ayam.jpg";
 import maggotImage from "../assets/maggot-fresh.webp";
 
-const WA_NUMBER = "6281270958582";
+const WA_NUMBER = "+62 822-6105-7620";
 
 const STEPS = [
   {

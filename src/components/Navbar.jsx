@@ -5,13 +5,13 @@ import {
   X,
   MessageCircle,
   LayoutDashboard,
-  PawPrint,
 } from "lucide-react";
 
+import logoTersuara from "../assets/logofix.png";
 import pertaminaLogo from "../assets/pertamina-logo.png";
 import { useAuth } from "../context/AuthContext";
 
-const WA_NUMBER = "6281270958582";
+const WA_NUMBER = "+62 822-6105-7620";
 
 const NAV_LINKS = [
   {
@@ -78,26 +78,19 @@ export default function Navbar() {
               className="flex items-center gap-3 shrink-0"
             >
               {/* LOGO */}
-              <div
-                className="
-                  w-12
-                  h-12
-                  sm:w-13
-                  sm:h-13
-                  rounded-full
-                  bg-primary
-                  flex
-                  items-center
-                  justify-center
-                  shrink-0
-                "
-              >
-                <PawPrint
-                  size={24}
-                  strokeWidth={2.4}
-                  className="text-white"
-                />
-              </div>
+              {/* LOGO TERSUARA */}
+<img
+  src={logoTersuara}
+  alt="Logo TERSUARA"
+  className="
+    w-20
+    h-12
+    sm:w-24
+    sm:h-14
+    object-contain
+    shrink-0
+  "
+/>
 
               {/* NAMA BRAND */}
               <div className="leading-none">
@@ -110,7 +103,7 @@ export default function Navbar() {
                     text-ink
                   "
                 >
-                  JURAGAN KAMBING
+                  TERSUARA
                 </p>
 
                 <p
@@ -123,7 +116,7 @@ export default function Navbar() {
                     text-primary
                   "
                 >
-                  SEI SIAK
+                  TERNAK SUMBER SARI SEJAHTERA
                 </p>
               </div>
 

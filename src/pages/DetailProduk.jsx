@@ -25,7 +25,7 @@ import Footer from "../components/Footer";
 import { useProduk } from "../context/ProdukContext";
 import { getProductImage } from "../utils/productImages";
 
-const WA_NUMBER = "6281270958582";
+const WA_NUMBER = "+62 822-6105-7620";
 
 // ============================================================
 // HELPER

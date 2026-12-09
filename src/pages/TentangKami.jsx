@@ -26,7 +26,7 @@ import { useGaleri } from "../context/GaleriContext";
 import pertaminaLogo from "../assets/pertamina-logo.png";
 import fuelTerminalImage from "../assets/fuel-terminal.jpeg";
 
-const NOMOR_WHATSAPP = "6281270958582";
+const NOMOR_WHATSAPP = "+62 822-6105-7620";
 
 export default function TentangKami() {
   const { kegiatan, loading } = useKegiatan();
@@ -48,7 +48,7 @@ export default function TentangKami() {
 
   function handleMaps() {
     const url =
-      "https://www.google.com/maps/search/?api=1&query=Jl.+Sei+Siak,+Pekanbaru,+Riau";
+      "https://maps.app.goo.gl/zW5NRaU5kS7W7mzt7";
 
     window.open(url, "_blank");
   }
@@ -68,7 +68,7 @@ export default function TentangKami() {
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white border border-line shadow-sm">
               <Leaf size={14} className="text-primary" />
               <span className="text-[11px] sm:text-xs font-bold text-primary">
-                Juragan Kambing Sei Siak
+                TERSUARA
               </span>
             </div>
 
@@ -80,7 +80,7 @@ export default function TentangKami() {
             </h1>
 
             <p className="text-sm sm:text-base text-muted leading-relaxed mt-4 max-w-2xl">
-              Mengenal lebih dekat Juragan Kambing Sei Siak, usaha ternak
+              Mengenal lebih dekat TERSUARA, usaha ternak
               keluarga yang menjadi bagian dari program UMKM binaan Pertamina
               Patra Niaga Fuel Terminal Sei Siak.
             </p>
@@ -116,7 +116,7 @@ export default function TentangKami() {
           <SectionHeading
             blueWord="Profil"
             redWord="Kami"
-            subtitle="Mengenal lebih dekat usaha dan kegiatan Juragan Kambing Sei Siak."
+            subtitle="Mengenal lebih dekat usaha dan kegiatan TERSUARA."
           />
 
           <div className="mt-7 grid grid-cols-1 lg:grid-cols-[1.05fr_0.95fr] gap-6">
@@ -129,7 +129,7 @@ export default function TentangKami() {
 
                 <div>
                   <p className="text-[11px] font-bold uppercase tracking-wider text-primary">
-                    Juragan Kambing Sei Siak
+                    TERSUARA
                   </p>
 
                   <h2 className="font-heading text-xl sm:text-2xl font-bold text-ink mt-1">
@@ -140,7 +140,7 @@ export default function TentangKami() {
 
               <div className="space-y-4 mt-6">
                 <p className="text-sm leading-7 text-muted">
-                  Juragan Kambing Sei Siak merupakan usaha ternak keluarga
+                  TERSUARA merupakan usaha ternak keluarga
                   yang bergerak dalam pengelolaan dan pengembangan peternakan.
                   Kegiatan usaha mencakup peternakan kambing, ayam kampung,
                   serta pengembangan produk pendukung peternakan.
@@ -208,7 +208,7 @@ export default function TentangKami() {
                     Dokumentasi
                   </p>
                   <h3 className="font-heading text-lg sm:text-xl font-bold text-ink mt-1">
-                    Galeri Juragan Kambing
+                    Galeri TERSUARA
                   </h3>
                 </div>
 
@@ -227,7 +227,7 @@ export default function TentangKami() {
                   >
                     <img
                       src={item.image_url}
-                      alt={item.keterangan || "Galeri Juragan Kambing"}
+                      alt={item.keterangan || "Galeri TERSUARA"}
                       className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                     />
 
@@ -274,7 +274,7 @@ export default function TentangKami() {
                 </h2>
 
                 <p className="text-sm leading-6 text-white/75 mt-4">
-                  Juragan Kambing Sei Siak berkembang sebagai bagian dari
+                  TERSUARA berkembang sebagai bagian dari
                   program UMKM binaan Pertamina Patra Niaga Fuel Terminal Sei
                   Siak.
                 </p>
@@ -300,7 +300,7 @@ export default function TentangKami() {
                 <p className="text-sm text-muted leading-7 mt-5">
                   Dukungan melalui program tanggung jawab sosial dan
                   pemberdayaan masyarakat menjadi bagian dari proses
-                  pengembangan usaha Juragan Kambing Sei Siak. Pendampingan
+                  pengembangan usaha TERSUARA. Pendampingan
                   tersebut diarahkan untuk membantu pengembangan usaha dan
                   meningkatkan keberlanjutan kegiatan peternakan.
                 </p>
@@ -357,13 +357,13 @@ export default function TentangKami() {
                 </h2>
 
                 <p className="text-sm text-muted leading-7 mt-5">
-                  Fuel Terminal Sei Siak merupakan bagian dari Pertamina Patra
-                  Niaga yang berada di wilayah Sei Siak, Pekanbaru, Riau.
+                 Fuel Terminal Sei Siak beroperasi di bawah PT Pertamina Patra Niaga Regional Sumatera Bagian Utara (Sumbagut) 
+                 di Jl. Tanjung Datuk, Tj. Rhu, Kec. Lima Puluh, Kota Pekanbaru, Riau 28152.
                 </p>
 
                 <p className="text-sm text-muted leading-7 mt-3">
                   Melalui program pemberdayaan masyarakat dan UMKM binaan,
-                  hubungan dengan Juragan Kambing Sei Siak menjadi salah satu
+                  hubungan dengan TERSUARA menjadi salah satu
                   bagian dari upaya pengembangan usaha masyarakat di sekitar
                   wilayah operasional.
                 </p>
@@ -373,7 +373,7 @@ export default function TentangKami() {
 
                   <div>
                     <p className="text-xs font-bold text-ink">
-                      Wilayah Sei Siak
+                      Jl. Tanjung Datuk, Tj. Rhu, Kec. Lima Puluh
                     </p>
                     <p className="text-xs text-muted mt-1">
                       Pekanbaru, Riau
@@ -446,7 +446,7 @@ export default function TentangKami() {
           <SectionHeading
             blueWord="Lokasi &"
             redWord="Kontak"
-            subtitle="Temukan lokasi dan hubungi Juragan Kambing Sei Siak untuk mendapatkan informasi lebih lanjut."
+            subtitle="Temukan lokasi dan hubungi TERSUARA untuk mendapatkan informasi lebih lanjut."
           />
 
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_0.8fr] gap-6 mt-7">
@@ -468,11 +468,11 @@ export default function TentangKami() {
                 </p>
 
                 <h3 className="font-heading text-xl font-bold text-ink mt-1">
-                  Juragan Kambing Sei Siak
+                  TERSUARA
                 </h3>
 
                 <p className="text-sm text-muted leading-6 mt-3">
-                  Jl. Sei Siak, Pekanbaru, Riau
+                  Jl. Sumber Sari, Tj. Rhu, Lima Puluh, Kota Pekanbaru, Riau 28151
                 </p>
 
                 <button
