@@ -825,7 +825,10 @@ function ProductCard({ product }) {
    ACTIVITY CARD
 ============================================================ */
 
+
 function ActivityCard({ item }) {
+  const [showDetail, setShowDetail] = useState(false);
+
   const title =
     item.title ||
     item.judul ||
@@ -838,6 +841,19 @@ function ActivityCard({ item }) {
     item.image ||
     item.gambar ||
     "";
+
+  const description =
+    item.deskripsi ||
+    item.deskripsi_lengkap ||
+    item.description ||
+    item.keterangan ||
+    "Belum ada deskripsi kegiatan.";
+
+  const category =
+    item.kategori ||
+    item.category ||
+    item.label ||
+    "Kegiatan";
 
   const date =
     item.activity_date ||
@@ -860,49 +876,129 @@ function ActivityCard({ item }) {
   }
 
   return (
-    <article
-      className="
-        overflow-hidden
-        bg-white
-        border
-        border-line
-        rounded-xl
-        sm:rounded-2xl
-        shadow-card
-        hover:shadow-soft
-        transition-all
-        duration-300
-        hover:-translate-y-1
-      "
-    >
-      <div className="h-[155px] sm:h-[170px] bg-cream">
-
-        {image ? (
-          <img
-            src={image}
-            alt={title}
-            className="w-full h-full object-cover"
-          />
-        ) : (
-          <div className="w-full h-full flex items-center justify-center bg-primary-tint text-primary">
-            <Calendar size={30} />
+    <>
+      {/* KARTU KEGIATAN */}
+      <article
+        className="
+          overflow-hidden
+          bg-white
+          border border-line
+          rounded-xl sm:rounded-2xl
+          shadow-card
+          hover:shadow-soft
+          transition-all duration-300
+          hover:-translate-y-1
+        "
+      >
+        <button
+          type="button"
+          onClick={() => setShowDetail(true)}
+          className="w-full text-left cursor-pointer"
+        >
+          {/* Foto */}
+          <div className="h-[155px] sm:h-[170px] bg-cream">
+            {image ? (
+              <img
+                src={image}
+                alt={title}
+                className="w-full h-full object-cover"
+              />
+            ) : (
+              <div className="w-full h-full flex items-center justify-center bg-primary-tint text-primary">
+                <Calendar size={30} />
+              </div>
+            )}
           </div>
-        )}
 
-      </div>
+          {/* Informasi */}
+          <div className="p-3.5 sm:p-4">
+            <h3 className="font-heading text-xs sm:text-sm font-bold text-ink leading-snug line-clamp-2">
+              {title}
+            </h3>
 
-      <div className="p-3.5 sm:p-4">
+            <div className="flex items-center gap-1.5 mt-2 text-[9px] sm:text-[10px] text-muted">
+              <Calendar size={11} />
+              <span>{formattedDate}</span>
+            </div>
 
-        <h3 className="font-heading text-xs sm:text-sm font-bold text-ink leading-snug line-clamp-2">
-          {title}
-        </h3>
+            <p className="text-[10px] text-primary font-semibold mt-2">
+              Lihat detail kegiatan →
+            </p>
+          </div>
+        </button>
+      </article>
 
-        <div className="flex items-center gap-1.5 mt-2 text-[9px] sm:text-[10px] text-muted">
-          <Calendar size={11} />
-          <span>{formattedDate}</span>
+      {/* POPUP DETAIL KEGIATAN */}
+      {showDetail && (
+        <div
+          className="fixed inset-0 z-[9999] bg-black/60 backdrop-blur-sm flex items-center justify-center p-4"
+          onClick={() => setShowDetail(false)}
+        >
+          <div
+            className="bg-white w-full max-w-xl max-h-[90vh] overflow-y-auto rounded-2xl shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            {/* Header */}
+            <div className="flex items-center justify-between p-4 border-b border-line">
+              <h2 className="font-heading font-bold text-ink">
+                Detail Kegiatan
+              </h2>
+
+              <button
+                type="button"
+                onClick={() => setShowDetail(false)}
+                className="w-8 h-8 rounded-full bg-cream text-ink hover:bg-primary hover:text-white transition-colors text-xl"
+                aria-label="Tutup detail"
+              >
+                ×
+              </button>
+            </div>
+
+            {/* Foto */}
+            {image && (
+              <img
+                src={image}
+                alt={title}
+                className="w-full max-h-[280px] object-cover"
+              />
+            )}
+
+            {/* Isi Detail */}
+            <div className="p-5 sm:p-6">
+              <span className="inline-block bg-primary-tint text-primary text-xs font-bold px-3 py-1.5 rounded-full mb-3">
+                {category}
+              </span>
+
+              <h2 className="font-heading text-lg sm:text-xl font-extrabold text-ink leading-snug">
+                {title}
+              </h2>
+
+              <div className="flex items-center gap-2 text-muted text-xs mt-3 mb-5">
+                <Calendar size={14} />
+                <span>{formattedDate}</span>
+              </div>
+
+              <div className="border-t border-line pt-4">
+                <h3 className="font-bold text-sm text-ink mb-2">
+                  Deskripsi Kegiatan
+                </h3>
+
+                <p className="text-sm text-muted leading-relaxed whitespace-pre-line">
+                  {description}
+                </p>
+              </div>
+
+              <button
+                type="button"
+                onClick={() => setShowDetail(false)}
+                className="mt-6 w-full bg-primary hover:bg-primary-dark text-white font-bold text-sm py-3 rounded-xl transition-colors"
+              >
+                Tutup
+              </button>
+            </div>
+          </div>
         </div>
-
-      </div>
-    </article>
+      )}
+    </>
   );
 }
